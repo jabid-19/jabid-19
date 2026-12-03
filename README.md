@@ -20,13 +20,17 @@
 [![Follow on X](https://img.shields.io/badge/Follow-@jabid__19-844f30?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/jabid_19)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jabid_Hasan-844f30?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jabid-hasan)
 
-<h3 align="left">What I'm building:</h3>
+<h3 align="left">What I'm building</h3>
+
+<p>Products I design and build on my own, end to end. Case studies for each are on <a href="https://www.jabidhasan.com/">jabidhasan.com</a>.</p>
 
 | Project | What it is | Built with |
 |---|---|---|
-| [**Vibe5**](https://vibe5.app) | A platform where AI creators share full workflow case studies: every prompt, tool and iteration. Launched on Product Hunt. | Next.js, Supabase (RLS), Upstash, Cloudflare R2 |
-| [**Tintoro**](https://tintoro.vercel.app) | Mix 60+ visual styles live in the browser, then copy the result as AI prompts, CSS tokens, or Tailwind and shadcn themes. | Next.js, WebGL shaders, OKLab color mixing |
-| [**own-the-canvas**](https://own-the-canvas.vercel.app/) | Open-source library of customizable canvas effect components for React. | React, TypeScript, Canvas API |
+| **Vibe5**<br/><sub>AI creator platform</sub><br/><sub>[Live](https://www.vibe5.app/) · [Case study](https://www.jabidhasan.com/projects/vibe5)</sub> | Where AI creators share their full workflow: every prompt, tool and iteration behind the result. Launched on Product Hunt. | Next.js, Supabase (RLS), Upstash, Cloudflare R2 |
+| **Sheenroom**<br/><sub>Material lab for generative 3D</sub><br/><sub>[Live](https://sheenroom.jabidhasan.com) · [Case study](https://www.jabidhasan.com/projects/sheenroom)</sub> | Design the surface, prompt the rest. Shape a material on live water, fire, smoke and plasma, tune metallic, roughness, transmission and IOR, then export renders and a prompt tuned for each AI 3D, image or video tool. Runs fully in the browser. | Next.js, WebGL |
+| **Tintoro**<br/><sub>Visual direction tool</sub><br/><sub>[Live](https://tintoro.jabidhasan.com) · [Case study](https://www.jabidhasan.com/projects/tintoro)</sub> | Know what you want before you generate. Mix 60+ visual styles live, then copy the result as AI prompts, CSS tokens, or Tailwind and shadcn themes. | Next.js, WebGL shaders, OKLab color mixing |
+| **Tibe**<br/><sub>Chrome extension</sub><br/><sub>[Chrome Web Store](https://chromewebstore.google.com/detail/tibe/ccgmolfekbhloiphlhonflfamdgdjjhd) · [Case study](https://www.jabidhasan.com/projects/tibe)</sub> | A new tab for people who build. Opens each project's localhost, repo and live site in one tab group, previews dev servers at phone, tablet and laptop widths, and shows your open PRs and issues. | Chrome Extensions API, GitHub API |
+| **own-the-canvas**<br/><sub>Open source</sub><br/><sub>[Live](https://own-the-canvas.vercel.app/) · [Case study](https://www.jabidhasan.com/projects/own-the-canvas)</sub> | Drop-in canvas effect components for React. No canvas knowledge needed. | React, TypeScript, Canvas API |
 
 <h3 align="left">Languages and Tools:</h3>
 
