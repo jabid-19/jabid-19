@@ -91,11 +91,11 @@
 
 <br/>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://raw.githubusercontent.com/jabid-19/jabid-19/output/profile-3d-contrib.svg" alt="3D contribution graph" width="100%" />
 </p>
 
-<br/>
+<br/> -->
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
