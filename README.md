@@ -20,13 +20,15 @@
 [![Follow on X](https://img.shields.io/badge/Follow-@jabid__19-844f30?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/jabid_19)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jabid_Hasan-844f30?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jabid-hasan)
 
+<p><img src="./assets/divider.svg" width="851" height="24" alt="" /></p>
+
 <h3 align="left">What I'm building</h3>
 
 <p>Products I design and build on my own, end to end: idea, design, code and launch. Case studies for each are on <a href="https://www.jabidhasan.com/">jabidhasan.com</a>.</p>
 
 <table>
   <tr>
-    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/vibe5"><img src="./assets/projects/vibe5.png" width="56" height="56" alt="Vibe5 logo" /></a></td>
+    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/vibe5"><img src="./assets/projects/vibe5.svg" width="56" height="56" alt="Vibe5 logo" /></a></td>
     <td valign="top">
       <b>Vibe5</b> &nbsp;<sub>AI creator platform</sub><br/>
       Where AI creators share the full workflow behind a result: every prompt, tool and iteration. Launched on Product Hunt.<br/>
@@ -35,7 +37,7 @@
     </td>
   </tr>
   <tr>
-    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/sheenroom"><img src="./assets/projects/sheenroom.png" width="56" height="56" alt="Sheenroom logo" /></a></td>
+    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/sheenroom"><img src="./assets/projects/sheenroom.svg" width="56" height="56" alt="Sheenroom logo" /></a></td>
     <td valign="top">
       <b>Sheenroom</b> &nbsp;<sub>Material lab for generative 3D</sub><br/>
       Design the surface, prompt the rest. Shape a material on live water, fire, smoke and plasma, tune metallic, roughness, transmission and IOR, then export renders and a prompt tuned for each AI 3D, image or video tool. Runs fully in the browser.<br/>
@@ -44,7 +46,7 @@
     </td>
   </tr>
   <tr>
-    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/tintoro"><img src="./assets/projects/tintoro.png" width="56" height="56" alt="Tintoro logo" /></a></td>
+    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/tintoro"><img src="./assets/projects/tintoro.svg" width="56" height="56" alt="Tintoro logo" /></a></td>
     <td valign="top">
       <b>Tintoro</b> &nbsp;<sub>Visual direction tool</sub><br/>
       Know what you want before you generate. Mix 60+ visual styles live, then copy the result as AI prompts, CSS tokens, or Tailwind and shadcn themes.<br/>
@@ -53,7 +55,7 @@
     </td>
   </tr>
   <tr>
-    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/tibe"><img src="./assets/projects/tibe.png" width="56" height="56" alt="Tibe logo" /></a></td>
+    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/tibe"><img src="./assets/projects/tibe.svg" width="56" height="56" alt="Tibe logo" /></a></td>
     <td valign="top">
       <b>Tibe</b> &nbsp;<sub>Chrome extension</sub><br/>
       A new tab for people who build. Opens each project's localhost, repo and live site in one tab group, previews dev servers at phone, tablet and laptop widths, and shows your open PRs and issues.<br/>
@@ -62,7 +64,7 @@
     </td>
   </tr>
   <tr>
-    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/own-the-canvas"><img src="./assets/projects/own-the-canvas.png" width="56" height="56" alt="own-the-canvas logo" /></a></td>
+    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/own-the-canvas"><img src="./assets/projects/own-the-canvas.svg" width="56" height="56" alt="own-the-canvas logo" /></a></td>
     <td valign="top">
       <b>own-the-canvas</b> &nbsp;<sub>Open source</sub><br/>
       Drop-in canvas effect components for React. No canvas knowledge needed.<br/>
@@ -72,70 +74,21 @@
   </tr>
 </table>
 
-<h3 align="left">Languages and Tools:</h3>
+<p><img src="./assets/divider.svg" width="851" height="24" alt="" /></p>
 
-<p><b>Languages</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=ts" height="28" alt="TypeScript" title="TypeScript" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=js" height="28" alt="JavaScript" title="JavaScript" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=html" height="28" alt="HTML" title="HTML" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=css" height="28" alt="CSS" title="CSS" />
+<h3 align="left">Languages and Tools</h3>
+
+<p align="left">
+  <img src="./assets/tools.svg" width="442" height="292" alt="Languages: TypeScript, JavaScript, HTML, CSS. Frontend: React, Next.js, Tailwind CSS, Three.js, Sass, Material UI. Backend and data: Node.js, Supabase, PostgreSQL, MongoDB, Vercel. Mobile: React Native, Expo. Design: Figma, Rive, Adobe XD." />
 </p>
-
-<p><b>Frontend</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=react" height="28" alt="React" title="React" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=nextjs" height="28" alt="Next.js" title="Next.js" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=tailwind" height="28" alt="Tailwind CSS" title="Tailwind CSS" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=threejs" height="28" alt="Three.js" title="Three.js" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=sass" height="28" alt="Sass" title="Sass" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=mui" height="28" alt="Material UI" title="Material UI" />
-</p>
-
-<p><b>Backend &amp; Data</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs" height="28" alt="Node.js" title="Node.js" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=supabase" height="28" alt="Supabase" title="Supabase" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=postgres" height="28" alt="PostgreSQL" title="PostgreSQL" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=mongodb" height="28" alt="MongoDB" title="MongoDB" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=vercel" height="28" alt="Vercel" title="Vercel" />
-</p>
-
-<p><b>Mobile</b></p>
-<p>
-  <img src="https://raw.githubusercontent.com/jabid-19/jabid-19/main/assets/react-native.svg" height="28" alt="React Native" title="React Native" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/jabid-19/jabid-19/main/assets/expo.svg" height="28" alt="Expo" title="Expo" />
-</p>
-
-<p><b>Design</b></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=figma" height="28" alt="Figma" title="Figma" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/jabid-19/jabid-19/main/assets/rive.svg" height="28" alt="Rive" title="Rive" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=xd" height="28" alt="Adobe XD" title="Adobe XD" />
-</p>
-
-<br/>
 
 <!-- <p align="center">
   <img src="https://raw.githubusercontent.com/jabid-19/jabid-19/output/profile-3d-contrib.svg" alt="3D contribution graph" width="100%" />
 </p>
 
 <br/> -->
+
+<p><img src="./assets/divider.svg" width="851" height="24" alt="" /></p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
