@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="851" height="24" viewBox="0 0 851 24" preserveAspectRatio="xMinYMid meet" role="presentation">
+<style>
+.ln{stroke-dasharray:1;stroke-dashoffset:1;animation:ln 1.4s cubic-bezier(.2,.7,.2,1) .3s forwards}
+.dt{opacity:0;transform-origin:6px 12px;animation:dt .5s cubic-bezier(.2,.7,.2,1) .1s forwards}
+@keyframes ln{to{stroke-dashoffset:0}}
+@keyframes dt{from{opacity:0;transform:scale(0)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="18" y1="0" x2="851" y2="0"><stop offset="0" stop-color="#bd7045"/><stop offset=".35" stop-color="#8b949e" stop-opacity=".45"/><stop offset="1" stop-color="#8b949e" stop-opacity="0"/></linearGradient></defs>
+<circle class="dt" cx="6" cy="12" r="4" fill="#bd7045"/>
+<line class="ln" x1="18" y1="12" x2="851" y2="12" stroke="url(#g)" stroke-width="1.5" pathLength="1"/>
+</svg>

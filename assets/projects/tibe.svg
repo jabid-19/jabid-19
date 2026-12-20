@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<style>
+.t{opacity:0;transform-origin:64px 64px;animation:t .6s cubic-bezier(.2,.7,.2,1) 0.46s forwards}
+.l{opacity:0;transform-origin:64px 64px;animation:l .7s cubic-bezier(.2,.7,.2,1) 0.64s forwards}
+@keyframes t{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+@keyframes l{from{opacity:0;transform:scale(.8) rotate(-8deg)}to{opacity:1;transform:none}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+</style>
+<rect class="t" x="1" y="1" width="126" height="126" rx="28" fill="#161616" stroke="#2e2e2e" stroke-width="2"/>
+<g class="l"><svg x="24.32" y="24.32" width="79.36" height="79.36" viewBox="86 74 344 344" overflow="visible">
+  
+  <path d="M124 384 V146 Q124 108 162 108 H234 Q254 108 264 125 L276 145 Q281 152 293 152 H352 Q392 152 392 192 V384"
+        fill="none" stroke="#f1ede4" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="172" cy="244" r="30" fill="#c4603a"/>
+  <path d="M164 320 H344" stroke="#f1ede4" stroke-width="20" stroke-linecap="round"/>
+</svg></g>
+</svg>

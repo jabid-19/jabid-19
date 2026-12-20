@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<style>
+.t{opacity:0;transform-origin:64px 64px;animation:t .6s cubic-bezier(.2,.7,.2,1) 0.34s forwards}
+.l{opacity:0;transform-origin:64px 64px;animation:l .7s cubic-bezier(.2,.7,.2,1) 0.52s forwards}
+@keyframes t{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+@keyframes l{from{opacity:0;transform:scale(.8) rotate(-8deg)}to{opacity:1;transform:none}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+</style>
+<rect class="t" x="1" y="1" width="126" height="126" rx="28" fill="#161616" stroke="#2e2e2e" stroke-width="2"/>
+<g class="l"><svg x="29.439999999999998" y="29.439999999999998" width="69.12" height="69.12" viewBox="0 0 32 32" overflow="visible"><circle cx="16" cy="16" r="13.5" fill="#D8D3C8"/><path d="M16 2.5a13.5 13.5 0 0 1 0 27z" fill="#E4572E"/><circle cx="16" cy="16" r="13.5" fill="none" stroke="#1B1B1B" stroke-width="3"/></svg></g>
+</svg>
