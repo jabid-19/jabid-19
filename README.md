@@ -22,15 +22,55 @@
 
 <h3 align="left">What I'm building</h3>
 
-<p>Products I design and build on my own, end to end. Case studies for each are on <a href="https://www.jabidhasan.com/">jabidhasan.com</a>.</p>
+<p>Products I design and build on my own, end to end: idea, design, code and launch. Case studies for each are on <a href="https://www.jabidhasan.com/">jabidhasan.com</a>.</p>
 
-| Project | What it is | Built with |
-|---|---|---|
-| **Vibe5**<br/><sub>AI creator platform</sub><br/><sub>[Live](https://www.vibe5.app/) · [Case study](https://www.jabidhasan.com/projects/vibe5)</sub> | Where AI creators share their full workflow: every prompt, tool and iteration behind the result. Launched on Product Hunt. | Next.js, Supabase (RLS), Upstash, Cloudflare R2 |
-| **Sheenroom**<br/><sub>Material lab for generative 3D</sub><br/><sub>[Live](https://sheenroom.jabidhasan.com) · [Case study](https://www.jabidhasan.com/projects/sheenroom)</sub> | Design the surface, prompt the rest. Shape a material on live water, fire, smoke and plasma, tune metallic, roughness, transmission and IOR, then export renders and a prompt tuned for each AI 3D, image or video tool. Runs fully in the browser. | Next.js, WebGL |
-| **Tintoro**<br/><sub>Visual direction tool</sub><br/><sub>[Live](https://tintoro.jabidhasan.com) · [Case study](https://www.jabidhasan.com/projects/tintoro)</sub> | Know what you want before you generate. Mix 60+ visual styles live, then copy the result as AI prompts, CSS tokens, or Tailwind and shadcn themes. | Next.js, WebGL shaders, OKLab color mixing |
-| **Tibe**<br/><sub>Chrome extension</sub><br/><sub>[Chrome Web Store](https://chromewebstore.google.com/detail/tibe/ccgmolfekbhloiphlhonflfamdgdjjhd) · [Case study](https://www.jabidhasan.com/projects/tibe)</sub> | A new tab for people who build. Opens each project's localhost, repo and live site in one tab group, previews dev servers at phone, tablet and laptop widths, and shows your open PRs and issues. | Chrome Extensions API, GitHub API |
-| **own-the-canvas**<br/><sub>Open source</sub><br/><sub>[Live](https://own-the-canvas.vercel.app/) · [Case study](https://www.jabidhasan.com/projects/own-the-canvas)</sub> | Drop-in canvas effect components for React. No canvas knowledge needed. | React, TypeScript, Canvas API |
+<table>
+  <tr>
+    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/vibe5"><img src="./assets/projects/vibe5.png" width="56" height="56" alt="Vibe5 logo" /></a></td>
+    <td valign="top">
+      <b>Vibe5</b> &nbsp;<sub>AI creator platform</sub><br/>
+      Where AI creators share the full workflow behind a result: every prompt, tool and iteration. Launched on Product Hunt.<br/>
+      <sub><code>Next.js</code> <code>Supabase RLS</code> <code>Upstash</code> <code>Cloudflare R2</code></sub><br/>
+      <sub><a href="https://www.vibe5.app/">Live</a> · <a href="https://www.jabidhasan.com/projects/vibe5">Case study</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/sheenroom"><img src="./assets/projects/sheenroom.png" width="56" height="56" alt="Sheenroom logo" /></a></td>
+    <td valign="top">
+      <b>Sheenroom</b> &nbsp;<sub>Material lab for generative 3D</sub><br/>
+      Design the surface, prompt the rest. Shape a material on live water, fire, smoke and plasma, tune metallic, roughness, transmission and IOR, then export renders and a prompt tuned for each AI 3D, image or video tool. Runs fully in the browser.<br/>
+      <sub><code>Next.js</code> <code>React Three Fiber</code> <code>WebGL shaders</code></sub><br/>
+      <sub><a href="https://sheenroom.jabidhasan.com">Live</a> · <a href="https://www.jabidhasan.com/projects/sheenroom">Case study</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/tintoro"><img src="./assets/projects/tintoro.png" width="56" height="56" alt="Tintoro logo" /></a></td>
+    <td valign="top">
+      <b>Tintoro</b> &nbsp;<sub>Visual direction tool</sub><br/>
+      Know what you want before you generate. Mix 60+ visual styles live, then copy the result as AI prompts, CSS tokens, or Tailwind and shadcn themes.<br/>
+      <sub><code>Next.js</code> <code>WebGL shaders</code> <code>OKLab color mixing</code></sub><br/>
+      <sub><a href="https://tintoro.jabidhasan.com">Live</a> · <a href="https://www.jabidhasan.com/projects/tintoro">Case study</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/tibe"><img src="./assets/projects/tibe.png" width="56" height="56" alt="Tibe logo" /></a></td>
+    <td valign="top">
+      <b>Tibe</b> &nbsp;<sub>Chrome extension</sub><br/>
+      A new tab for people who build. Opens each project's localhost, repo and live site in one tab group, previews dev servers at phone, tablet and laptop widths, and shows your open PRs and issues.<br/>
+      <sub><code>Chrome Extensions API</code> <code>GitHub API</code></sub><br/>
+      <sub><a href="https://chromewebstore.google.com/detail/tibe/ccgmolfekbhloiphlhonflfamdgdjjhd">Chrome Web Store</a> · <a href="https://tibe.jabidhasan.com/">Website</a> · <a href="https://www.jabidhasan.com/projects/tibe">Case study</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="76" align="center" valign="top"><a href="https://www.jabidhasan.com/projects/own-the-canvas"><img src="./assets/projects/own-the-canvas.png" width="56" height="56" alt="own-the-canvas logo" /></a></td>
+    <td valign="top">
+      <b>own-the-canvas</b> &nbsp;<sub>Open source</sub><br/>
+      Drop-in canvas effect components for React. No canvas knowledge needed.<br/>
+      <sub><code>React</code> <code>TypeScript</code> <code>Canvas API</code></sub><br/>
+      <sub><a href="https://own-the-canvas.vercel.app/">Live</a> · <a href="https://github.com/jabid-19/own-the-canvas">Source</a> · <a href="https://www.jabidhasan.com/projects/own-the-canvas">Case study</a></sub>
+    </td>
+  </tr>
+</table>
 
 <h3 align="left">Languages and Tools:</h3>
 
