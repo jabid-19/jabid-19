@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.jabidhasan.com/" target="_blank">
-    <img src="./banner-dissolve.svg" alt="Jabid Hasan" />
+    <img src="./banner-dissolve.svg" width="851" height="315" alt="Jabid Hasan" />
   </a>
 </p>
 
